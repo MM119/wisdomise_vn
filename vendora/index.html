@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="dark"/>
+<meta name="robots" content="noindex, nofollow"/>
+<meta name="description" content="Project Vendora — Veasyble pre-seed investor brief v12. The booking infrastructure powering independent retail media in Vietnam."/>
+<title>Veasyble | Project Vendora — Investor Edition v12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ================= SYSTEM — VEASYBLE BRAND (navy #203271 · orange #e85315) ================= */
+:root{
+  --navy:#203271; --navy2:#16244f; --deep:#0c1a3d; --deep2:#071029; --panel:#1b2c5e; --edge:#2a3f7a;
+  --paper:#ffffff; --wash:#f5f7fa; --line:#dfe4ee; --line2:#c9d1e2;
+  --ink:#16224a; --mut:#5d6b8a;
+  --orange:#e85315; --orange-hi:#ff7a42; --orange-deep:#b03d0c; --orange-ink:#fff;
+  --tint:#fdeee6; --tint2:#fdf4ef;
+  --gray:#8b93a6;
+  --disp:"Anton","Archivo Black",Impact,sans-serif;
+  --sans:"Archivo","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --mono:"Space Mono","SFMono-Regular",Consolas,monospace;
+  --ease:cubic-bezier(.22,.78,.24,1);
+}
+*{box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+html,body{width:100%;height:100%;margin:0}
+body{display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 38%,#101f47 0,var(--deep2) 74%);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+.deck{position:relative;width:min(100vw,calc(100vh * 16 / 9));max-width:100vw;aspect-ratio:16/9;overflow:hidden;background:var(--paper);box-shadow:0 2rem 7rem #000c;container-type:inline-size;isolation:isolate}
+
+/* ================= SLIDES ================= */
+.slide{position:absolute;inset:0;display:none;overflow:hidden;background:var(--paper);color:var(--ink)}
+.slide.active{display:block;animation:slideIn .5s var(--ease) both}
+@keyframes slideIn{from{opacity:0}to{opacity:1}}
+
+/* light ambience */
+.slide.light:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(circle at 102% -6%, #e8531514 0, transparent 24%),
+  radial-gradient(circle at -6% 106%, #20327108 0, transparent 26%)}
+.slide.light:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.4;
+  background-image:radial-gradient(#20327112 1px, transparent 1.4px);background-size:2cqw 2cqw;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 58%);mask-image:linear-gradient(180deg,#000 0%,transparent 58%)}
+
+/* dark ambience */
+.slide.dark{color:#fff;background:var(--deep2)}
+.slide.dark:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(circle at 86% 4%, #e8531512 0, transparent 30%),
+  radial-gradient(circle at 4% 100%, #2a3f7a28 0, transparent 32%),
+  linear-gradient(150deg, #142650 0, #0c1a3d 54%, #071029 100%)}
+.gridfx{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);
+  background-size:5.5cqw 5.5cqw;
+  -webkit-mask-image:radial-gradient(circle at 74% 22%,#000 0,transparent 72%);mask-image:radial-gradient(circle at 74% 22%,#000 0,transparent 72%)}
+
+/* photo beds */
+.bgimg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.scrim{position:absolute;inset:0;z-index:0;pointer-events:none}
+.scrim.cover{background:linear-gradient(94deg,#071029f2 0,#0c1a3dd8 34%,#0c1a3d70 62%,#0c1a3d38 100%),linear-gradient(0deg,#071029e8 0,transparent 34%)}
+.scrim.close{background:linear-gradient(96deg,#071029f7 0,#0c1a3de2 40%,#0c1a3d88 70%,#0c1a3d48 100%),linear-gradient(0deg,#071029e6 0,transparent 32%)}
+
+.content{position:relative;z-index:1;height:100%;padding:4.4cqw 6.1cqw 4.2cqw;display:flex;flex-direction:column}
+.push-bottom{margin-top:auto}
+
+/* ================= TYPE ================= */
+.eyebrow{display:flex;align-items:center;gap:.7cqw;margin:0 0 .9cqw;font-family:var(--mono);color:var(--orange);font-size:.82cqw;font-weight:700;letter-spacing:.26em;text-transform:none}
+.eyebrow:before{content:"";width:1.6cqw;height:.26cqw;background:var(--orange);flex:none}
+.dark .eyebrow{color:var(--orange-hi)}
+.title{margin:0 0 .4cqw;font-family:var(--disp);font-weight:400;text-transform:uppercase;color:var(--ink);font-size:3.15cqw;line-height:1.04;letter-spacing:.004em;max-width:94cqw}
+.dark .title{color:#fff}
+.title .mark,.mark{background:var(--orange);color:#fff;padding:.02em .18em .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone;font-style:normal}
+.sub{max-width:74cqw;margin:.9cqw 0 0;color:var(--mut);font-size:1.16cqw;line-height:1.5;font-weight:500}
+.dark .sub{color:#c3cde4}
+.mono{font-family:var(--mono)}
+.small{font-size:.94cqw;line-height:1.45}
+.bignum{font-family:var(--disp);font-variant-numeric:tabular-nums;line-height:.92;letter-spacing:.005em}
+.pos-line{margin:.6cqw 0 0;font-family:var(--mono);font-size:1.06cqw;font-weight:700;letter-spacing:.06em;color:var(--orange-deep)}
+.dark .pos-line{color:var(--orange-hi)}
+.uline{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:.18cqw;text-underline-offset:.22cqw}
+
+/* staggered reveal */
+body.js .rv{opacity:0}
+body.js .slide.active .rv{animation:rise .7s var(--ease) both;animation-delay:calc(var(--d,0) * 85ms + 120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(1.1cqw)}to{opacity:1;transform:none}}
+
+/* ================= SHARED ================= */
+.mt1{margin-top:1.1cqw}.mt2{margin-top:1.7cqw}.mt3{margin-top:2.4cqw}
+
+.band{display:grid;grid-template-columns:16.5cqw 1fr;align-items:stretch;background:var(--navy);color:#fff;margin-bottom:.8cqw;overflow:hidden;box-shadow:0 .7cqw 1.8cqw #2032712e;position:relative}
+.band>b{display:flex;align-items:center;padding:.85cqw 1.15cqw;color:var(--orange-hi);font-family:var(--mono);font-weight:700;font-size:.78cqw;letter-spacing:.16em;text-transform:uppercase;border-right:1px solid #ffffff20}
+.band>span{display:flex;align-items:center;padding:.9cqw 1.25cqw;font-size:1.06cqw;line-height:1.42;font-weight:500;color:#e8edf6}
+.band .hl{color:var(--orange-hi);font-weight:800}
+.band:after{content:"";position:absolute;left:0;top:0;bottom:0;width:.34cqw;background:var(--orange)}
+.dark .band{background:#ffffff0d;border:1px solid #ffffff1c;box-shadow:none}
+.dark .band>b{border-right-color:#ffffff1c}
+
+ul.clean{margin:.4cqw 0 0;padding:0;list-style:none}
+ul.clean li{position:relative;margin:.46cqw 0;padding-left:1.2cqw;font-size:1.02cqw;line-height:1.38;font-weight:500}
+ul.clean li:before{content:"";position:absolute;left:0;top:.44em;width:.5cqw;height:.5cqw;background:var(--orange)}
+
+/* status chips */
+.st{display:inline-flex;align-items:center;gap:.45cqw;padding:.3cqw .66cqw;font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;flex:none}
+.st i{width:.52cqw;height:.52cqw;border-radius:50%}
+.st.live{background:var(--orange);color:#fff}.st.live i{background:#fff}
+.st.build{background:var(--navy);color:#fff}.st.build i{background:var(--orange-hi)}
+.st.design{background:#e8ecf3;color:#5d6b8a}.st.design i{background:#5d6b8a}
+
+.chip{display:inline-flex;align-items:center;gap:.45cqw;padding:.32cqw .68cqw;font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;align-self:flex-start}
+.chip.plain{background:#e8ecf3;color:#3d4d78}
+.chip.dark{background:var(--navy);color:var(--orange-hi)}
+
+.source-note{margin-top:.75cqw;font-family:var(--mono);color:var(--gray);font-size:.82cqw;line-height:1.5;letter-spacing:.02em}
+.dark .source-note{color:#ffffff5e}
+
+/* chrome on slides */
+.folio{position:absolute;z-index:3;right:2.6cqw;top:2.3cqw;display:flex;align-items:center;gap:.9cqw;font-family:var(--mono);font-size:.76cqw;letter-spacing:.18em;color:#9aa3b8}
+.folio .conf{font-size:.76cqw;letter-spacing:.14em;text-transform:uppercase;color:#b3bac9}
+.dark .folio{color:#ffffff6e}
+.dark .folio .conf{color:#ffffff48}
+.cover-credit{position:absolute;z-index:3;right:6.1cqw;bottom:.55cqw;font-family:var(--mono);font-size:.52cqw;letter-spacing:.08em;color:#ffffff38;text-transform:uppercase}
+
+/* ================= COVER ================= */
+.cover .content{justify-content:flex-end;padding-bottom:0}
+.cover-net{position:absolute;z-index:1;right:0;top:0;bottom:0;width:52cqw;pointer-events:none;opacity:.8}
+.cover-net svg{width:100%;height:100%}
+.cover-net .nd{fill:var(--orange)}
+.cover-net .nd2{fill:#ffffff}
+.cover-net .ln{stroke:#e8531552;stroke-width:1;fill:none}
+.cover-net .pulse{transform-origin:center;animation:npulse 2.6s ease-out infinite}
+@keyframes npulse{0%{opacity:.85;r:4}70%{opacity:0;r:13}100%{opacity:0;r:13}}
+.cover .brandrow{display:flex;align-items:center;gap:1cqw;margin-bottom:1.5cqw}
+.brandmark{display:inline-flex;align-items:center;padding:.36cqw .8cqw;background:#fff}
+.brandmark img{height:2.9cqw;width:auto;display:block}
+.projtag{font-family:var(--mono);font-size:.82cqw;letter-spacing:.24em;color:#ffffff8c;text-transform:uppercase}
+.cover .title{font-size:5.0cqw;max-width:62cqw;color:#fff;line-height:1.18}
+.cover .title .mark{display:inline-block;margin-top:.12em;padding:.01em .22em .04em}
+.cover .sub{max-width:54cqw;color:#c3cde4;font-size:1.32cqw}
+.cover-rail{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);margin:2.8cqw -6.1cqw 0;border-top:1px solid #ffffff26;background:#071029b8;backdrop-filter:blur(4px)}
+.cover-rail>div{padding:1.5cqw 1.6cqw 1.8cqw;border-left:1px solid #ffffff1a}
+.cover-rail>div:first-child{border-left:0;padding-left:6.1cqw}
+.cover-rail b{display:block;font-family:var(--disp);font-size:4.2cqw;line-height:.95;color:#fff;font-variant-numeric:tabular-nums}
+.cover-rail b i{font-style:normal;color:var(--orange-hi)}
+.cover-rail>div>span{display:block;margin-top:.5cqw;font-family:var(--mono);font-size:.8cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#9aa8c4}
+
+/* ================= PROBLEM ================= */
+.prob-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.2cqw;flex:1;min-height:0;align-items:stretch}
+.prob-left{display:flex;flex-direction:column;gap:1cqw;justify-content:center}
+.pcard{position:relative;padding:1.1cqw 1.3cqw;background:#fff;border:1px solid var(--line);box-shadow:0 .5cqw 1.6cqw #16224a0f}
+.pcard .h{font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin-bottom:.4cqw}
+.pcard p{margin:0;font-size:1.02cqw;line-height:1.4;font-weight:500;color:var(--ink)}
+.pcard p strong{color:var(--orange-deep)}
+.prob-right{display:flex;flex-direction:column;justify-content:center;background:#fff;border:1px solid var(--line);box-shadow:0 .5cqw 1.6cqw #16224a0f;padding:1.6cqw 1.5cqw;position:relative;overflow:hidden}
+.prob-right .wn-call{margin-top:0}
+.wn-call .big{font-family:var(--disp);font-size:5cqw;line-height:.92;color:var(--navy)}
+.wn-call .big small{font-size:2cqw;color:var(--mut)}
+.wn-call .lab{margin-top:.5cqw;font-family:var(--mono);font-size:.84cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gray)}
+.wn-facts{margin-top:1.3cqw;border-top:1px solid var(--line)}
+.wn-facts>div{display:grid;grid-template-columns:2.4cqw 1fr;gap:.8cqw;padding:.75cqw 0;border-bottom:1px solid var(--line)}
+.wn-facts b{font-family:var(--disp);font-size:1.4cqw;color:var(--orange);line-height:1}
+.wn-facts p{margin:0;font-size:.98cqw;line-height:1.4;color:var(--mut);font-weight:500}
+.wn-facts p strong{color:var(--ink)}
+
+/* ================= HOW IT WORKS — RAIL ================= */
+.rail{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4cqw;margin-top:2.6cqw;flex:1;align-content:start}
+.rail:before{content:"";position:absolute;left:1.2cqw;right:1.2cqw;top:4.85cqw;height:2px;background:linear-gradient(90deg,var(--orange) 0,var(--orange) 22%,var(--line2) 22%,var(--line2) 100%)}
+.stop{position:relative;padding-top:0}
+.stop .num{font-family:var(--disp);font-size:3.9cqw;line-height:1;color:var(--ink)}
+.stop.live .num{color:var(--orange)}
+.stop .dot{position:absolute;left:.35cqw;top:4.35cqw;width:1.05cqw;height:1.05cqw;border-radius:50%;background:var(--paper);border:.26cqw solid var(--line2)}
+.stop.live .dot{background:var(--orange);border-color:var(--orange-deep);box-shadow:0 0 0 .5cqw #e8531530}
+.stop.build .dot{background:var(--navy);border-color:var(--navy2)}
+.stop h3{margin:2.6cqw 0 0;font-family:var(--sans);font-weight:800;font-size:1.32cqw;text-transform:uppercase;letter-spacing:.04em;color:var(--ink)}
+.stop p{margin:.5cqw 0 0;font-size:1.02cqw;line-height:1.44;color:var(--mut);font-weight:500}
+.stop .st{margin-top:.7cqw}
+.rail.compact{gap:1.7cqw;margin-top:2cqw;flex:none}
+.rail.compact:before{top:3.55cqw}
+.rail.compact .stop .num{font-size:2.7cqw}
+.rail.compact .stop .dot{top:3.1cqw;width:.9cqw;height:.9cqw;left:.25cqw;border-width:.22cqw}
+.rail.compact .stop h3{margin-top:2cqw;font-size:1.14cqw}
+.rail.compact .stop p{font-size:.9cqw;line-height:1.42}
+.rail.compact .stop .st{margin-top:.55cqw}
+
+/* ================= PRODUCT — APP MOCK ================= */
+.app{margin-top:1.5cqw;flex:1;min-height:0;max-height:31.5cqw;display:flex;flex-direction:column;background:var(--deep2);border:1px solid var(--edge);box-shadow:0 1.4cqw 3.2cqw #20327138;position:relative}
+.app-top{height:2.2cqw;background:var(--navy2);display:flex;align-items:center;gap:.42cqw;padding:0 .9cqw;flex:none;border-bottom:1px solid var(--edge)}
+.app-top i{width:.55cqw;height:.55cqw;border-radius:50%;background:#ffffff38}
+.app-top .url{margin-left:.9cqw;font-family:var(--mono);font-size:.84cqw;letter-spacing:.08em;color:#ffffff90}
+.app-top .url b{color:var(--orange-hi);font-weight:700}
+.app-top .st{margin-left:auto}
+.app-body{display:grid;grid-template-columns:14.5cqw 1fr;flex:1;min-height:0}
+.app-side{padding:1cqw 1.1cqw;background:#0e1c40;border-right:1px solid var(--edge);display:flex;flex-direction:column}
+.app-side .fh{font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#7585a6}
+.fitem{display:flex;align-items:center;gap:.55cqw;margin-top:.6cqw;padding:.46cqw .6cqw;background:#152a56;border:1px solid var(--edge);color:#c3cde4;font-size:.88cqw;font-weight:600}
+.fitem .ic{font-size:1cqw;color:var(--orange-hi)}
+.app-stats{margin-top:auto;padding-top:.7cqw;border-top:1px solid var(--edge)}
+.app-stats div{display:flex;justify-content:space-between;align-items:baseline;padding:.36cqw 0;font-size:.8cqw;color:#8d9ab8}
+.app-stats b{font-family:var(--mono);font-weight:700;font-size:1.04cqw;color:var(--orange-hi)}
+.app-main{padding:1cqw 1.1cqw;display:flex;flex-direction:column;min-height:0}
+.searchbar{height:2.3cqw;background:#101f47;border:1px solid #2a3f7a;display:flex;align-items:center;gap:.6cqw;padding:0 .9cqw;color:#8d9ab8;font-size:.92cqw;flex:none}
+.searchbar .glass{color:var(--orange-hi);flex:none;width:1cqw;height:1cqw}
+.typebox{display:inline-block;max-width:calc(100% - 3cqw);overflow:hidden}
+.type{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;border-right:2px solid var(--orange);color:#e8edf6}
+body.js .slide.active .type{animation:typein 2.1s steps(46,end) .9s forwards,caret .75s step-end infinite}
+@keyframes typein{to{max-width:100%}}
+@keyframes caret{0%,100%{border-color:var(--orange)}50%{border-color:transparent}}
+.mapmock{margin-top:.8cqw;flex:1;min-height:4.2cqw;background:#101f44;position:relative;overflow:hidden;border:1px solid var(--edge)}
+.mapmock .streets{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 2.1cqw,#ffffff0c 2.1cqw calc(2.1cqw + 1px)),repeating-linear-gradient(90deg,transparent 0 3.1cqw,#ffffff0c 3.1cqw calc(3.1cqw + 1px))}
+.mapmock .artery{position:absolute;background:#1b2c5e;box-shadow:0 0 0 1px #2a3f7a}
+.pinw{position:absolute;width:1cqw;height:1cqw}
+body.js .pinw{opacity:0}
+body.js .slide.active .pinw{animation:rise .5s var(--ease) both;animation-delay:calc(1s + var(--d,0) * .2s)}
+.pinw:after{content:"";position:absolute;left:50%;top:50%;width:2.2cqw;height:2.2cqw;margin:-1.1cqw 0 0 -1.1cqw;border:1px solid #e8531580;border-radius:50%;animation:ring 2.6s ease-out infinite;animation-delay:calc(var(--d,0) * .4s)}
+@keyframes ring{0%{transform:scale(.35);opacity:.9}70%{transform:scale(1);opacity:0}100%{transform:scale(1);opacity:0}}
+.pin{position:absolute;left:.1cqw;top:.1cqw;width:.85cqw;height:.85cqw;border-radius:50%;background:var(--orange);box-shadow:0 0 .8cqw #e8531590}
+.pin:after{content:"";position:absolute;inset:.26cqw;border-radius:50%;background:var(--deep2)}
+.pin-label{position:absolute;padding:.16cqw .46cqw;background:#071029e8;border:1px solid #2a3f7a;color:#e8edf6;font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.vtable{margin-top:.8cqw;flex:none;border:1px solid var(--edge)}
+.vtrow{display:grid;grid-template-columns:2.2fr 1.3fr 1.2fr .9fr 1.2fr 1.2fr;gap:.6cqw;align-items:center;padding:.6cqw .8cqw;background:#0e1c40;border-top:1px solid #1b2c5e;font-size:.88cqw;color:#9aa8c4}
+.vtrow:first-child{border-top:0;background:#152a56;font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7585a6}
+.vtrow b{color:#e8edf6;font-weight:700}
+.vtrow .pr{font-family:var(--mono);font-weight:700;color:var(--orange-hi)}
+.vtrow .st{padding:.18cqw .5cqw;font-size:.74cqw}
+.co{position:absolute;z-index:4;display:flex;align-items:center;gap:.55cqw}
+.co i{display:grid;place-items:center;width:2.1cqw;height:2.1cqw;border-radius:50%;background:var(--orange);color:#fff;font-family:var(--disp);font-size:1.15cqw;box-shadow:0 0 0 .3cqw var(--deep2),0 .5cqw 1.2cqw #000a;flex:none}
+.co span{padding:.34cqw .66cqw;background:#071029e8;border:1px solid #e8531566;color:var(--orange-hi);font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.mocklabel{display:flex;align-items:center;gap:.7cqw;margin-top:.7cqw}
+.mocklabel .txt{font-family:var(--mono);font-size:.84cqw;letter-spacing:.1em;color:var(--gray);text-transform:uppercase}
+
+/* ================= SUPPLY — HERO DENSITY GRID ================= */
+.slide.hero{color:#fff;background:var(--deep2)}
+.slide.hero:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:
+  radial-gradient(circle at 50% 50%, #e8531508 0, transparent 50%),
+  linear-gradient(160deg, #0e1c40 0, #071029 60%, #050d20 100%)}
+.slide.hero .content{padding:3.6cqw 6.1cqw 3.2cqw}
+.density-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:.7cqw;margin-top:1.6cqw}
+.dg-cell{position:relative;padding:1cqw .9cqw;background:#ffffff08;border:1px solid #ffffff14;display:flex;flex-direction:column;justify-content:flex-end;min-height:5.5cqw;overflow:hidden}
+.dg-cell:before{content:"";position:absolute;left:0;bottom:0;width:100%;background:linear-gradient(0deg,var(--orange) 0,transparent 100%);opacity:var(--fill,0.1);pointer-events:none}
+.dg-cell.hot{border-color:#e8531544;background:#e853150f}
+.dg-cell.hot:before{opacity:.22}
+.dg-cell .dg-name{font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9aa8c4;position:relative;z-index:1}
+.dg-cell .dg-val{font-family:var(--disp);font-size:1.9cqw;line-height:1;color:#fff;position:relative;z-index:1;margin-top:.3cqw}
+.dg-cell.hot .dg-val{color:var(--orange-hi)}
+.dg-cell .dg-sub{font-size:.82cqw;color:#7585a6;position:relative;z-index:1;margin-top:.2cqw}
+.hero-metrics{display:flex;gap:3.2cqw;margin-top:1.8cqw;flex-wrap:wrap}
+.network-legend{margin-top:.75cqw;padding:.6cqw .85cqw;border-left:.28cqw solid var(--orange);background:#ffffff08;font-family:var(--mono);font-size:.76cqw;font-weight:700;letter-spacing:.10em;text-transform:uppercase;color:#c3cde4}
+.network-legend strong{color:var(--orange-hi)}
+.hm b{display:block;font-family:var(--disp);font-size:3.8cqw;line-height:.9;color:#fff}
+.hm b i{font-style:normal;color:var(--orange-hi)}
+.hm span{display:block;margin-top:.45cqw;font-family:var(--mono);font-size:.84cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8d9ab8}
+.hero-sub{display:flex;gap:2.8cqw;margin-top:1.4cqw;padding-top:1.1cqw;border-top:1px solid #ffffff18}
+.hs b{font-family:var(--disp);font-size:2.2cqw;line-height:1;color:#c3cde4}
+.hs b i{font-style:normal;color:var(--orange-hi)}
+.hs>span{display:block;margin-top:.3cqw;font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#7585a6}
+
+/* ================= DEMAND PIPELINE — CARDS ================= */
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:1cqw;margin-top:1.6cqw}
+.card{display:flex;flex-direction:column;padding:1.1cqw 1cqw;background:#ffffff0a;border:1px solid #ffffff1c;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;right:0;height:.26cqw;background:var(--edge)}
+.card.hot:before{background:var(--orange)}
+.card .card-icon{width:2.2cqw;height:2.2cqw;display:grid;place-items:center;background:#ffffff0c;border:1px solid #ffffff1e;color:#6b8fd4;font-size:1.2cqw;margin-bottom:.7cqw}
+.card.hot .card-icon{color:var(--orange-hi);border-color:#e8531544;background:#e8531514}
+.card .card-name{font-family:var(--sans);font-weight:800;font-size:1.06cqw;color:#fff;line-height:1.2}
+.card .card-sector{font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8d9ab8;margin-top:.3cqw}
+.card .card-loc{margin-top:.7cqw;font-size:.88cqw;color:#c3cde4;font-weight:500}
+.card .card-gmv{margin-top:auto;padding-top:.7cqw;font-family:var(--mono);font-weight:700;font-size:1.04cqw;color:var(--orange-hi)}
+.card .stage{margin-top:.6cqw}
+.pipe-source{margin-top:1.4cqw;padding:1cqw 1.3cqw;background:#ffffff08;border:1px solid #ffffff1a;border-left:.32cqw solid var(--orange)}
+.pipe-source .sh{font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-hi)}
+.pipe-source p{margin:.45cqw 0 0;font-size:.96cqw;line-height:1.44;color:#c3cde4;font-weight:500}
+.pipe-source p strong{color:#fff}
+
+/* ================= MARKET VOICES ================= */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1cqw;margin-top:1.7cqw;flex:1}
+.voice-card{display:flex;flex-direction:column;padding:1.35cqw 1.25cqw;background:#fff;border:1px solid var(--line);box-shadow:0 .55cqw 1.5cqw #16224a10;position:relative;overflow:hidden}
+.voice-card:before{content:"“";position:absolute;right:.8cqw;top:-1.8cqw;font-family:var(--disp);font-size:8cqw;line-height:1;color:var(--tint);pointer-events:none}
+.voice-card blockquote{position:relative;margin:0;font-size:1.02cqw;line-height:1.5;font-weight:600;color:var(--ink)}
+.voice-card .voice-by{position:relative;display:grid;grid-template-columns:3.45cqw 1fr;gap:.75cqw;align-items:center;margin-top:auto;padding-top:1cqw;border-top:1px solid var(--line);font-family:var(--mono);font-size:.76cqw;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.voice-card .voice-by img{width:3.45cqw;height:3.45cqw;object-fit:cover;object-position:center top;border-radius:50%;border:.14cqw solid var(--orange);box-shadow:0 0 0 .22cqw var(--tint)}
+.voice-card .voice-by b{display:block;color:var(--orange-deep);font-family:var(--sans);font-size:1.02cqw;letter-spacing:0;text-transform:none}
+.voice-card .voice-by span{display:block;margin-top:.25cqw}
+
+/* ================= BUSINESS MODEL — FLYWHEEL ================= */
+.flow3{display:grid;grid-template-columns:1fr 3.2cqw 1.14fr 3.2cqw 1fr;align-items:stretch;margin-top:1.4cqw}
+.fnode{display:flex;flex-direction:column;justify-content:center;padding:1cqw 1.1cqw;background:#ffffff0c;border:1px solid #ffffff20;border-top:.3cqw solid #3d549e}
+.fnode .fic{display:grid;place-items:center;width:2cqw;height:2cqw;margin-bottom:.55cqw;background:#ffffff10;border:1px solid #ffffff22;color:#a8c4ff;font-size:1.1cqw}
+.fnode .fl{font-family:var(--mono);font-size:.78cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#9aa8c4}
+.fnode b{display:block;margin-top:.3cqw;font-family:var(--disp);font-size:2.1cqw;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.fnode span{display:block;margin-top:.3cqw;font-size:.82cqw;line-height:1.35;color:#c3cde4;font-weight:500}
+.fnode.win{background:#152a56;border:1px solid #3d549e;border-top:.3cqw solid var(--orange)}
+.fnode.win .fic{background:#e853151c;border-color:#e8531544;color:var(--orange-hi)}
+.fnode.win .fl{color:#9aa8c4}
+.fnode.win b{color:var(--orange-hi)}
+.fnode.win span{color:#c3cde4;font-weight:500}
+.farr{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35cqw;color:#6b8fd4;font-size:1.3cqw}
+.farr span{font-family:var(--mono);font-size:.74cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7585a6}
+.flywheel{margin-top:1.4cqw;padding:1.3cqw 1.5cqw;background:#ffffff07;border:1px solid #ffffff18;position:relative}
+.flywheel .fw-title{font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-hi);margin-bottom:.9cqw}
+.fw-loop{display:flex;align-items:center;gap:.5cqw;flex-wrap:wrap}
+.fw-node{padding:.5cqw .8cqw;background:#ffffff0c;border:1px solid #ffffff22;font-size:.88cqw;font-weight:700;color:#e8edf6;white-space:nowrap}
+.fw-node.key{background:#e853151c;border-color:#e8531544;color:var(--orange-hi)}
+.fw-arr{color:#6b8fd4;font-size:1.1cqw;flex:none}
+.fw-metrics{display:flex;gap:2.6cqw;margin-top:1.1cqw;padding-top:.9cqw;border-top:1px solid #ffffff16}
+.fwm b{font-family:var(--disp);font-size:2.2cqw;line-height:1;color:#fff}
+.fwm b i{font-style:normal;color:var(--orange-hi)}
+.fwm span{display:block;margin-top:.3cqw;font-family:var(--mono);font-size:.78cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8d9ab8}
+.ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4cqw;margin-top:1.2cqw}
+.ev-col{padding:1cqw 1.2cqw;background:#ffffff0a;border:1px solid #ffffff1c}
+.ev-col.observed{border-top:.3cqw solid var(--orange)}
+.ev-col.validate{border-top:.3cqw solid #3d549e}
+.ev-col .eh{font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.6cqw}
+.ev-col.observed .eh{color:var(--orange-hi)}
+.ev-col.validate .eh{color:#8d9ab8}
+.ev-col ul{margin:0;padding:0;list-style:none}
+.ev-col li{position:relative;margin:.42cqw 0;padding-left:1.1cqw;font-size:.92cqw;line-height:1.38;color:#c3cde4;font-weight:500}
+.ev-col li:before{content:"";position:absolute;left:0;top:.42em;width:.44cqw;height:.44cqw}
+.ev-col.observed li:before{background:var(--orange)}
+.ev-col.validate li:before{background:#3d549e}
+.ev-col li strong{color:#fff}
+
+/* ================= MARKET + COMPETITIVE ================= */
+.mkt-grid{display:grid;grid-template-columns:.92fr 1.2fr;gap:2.6cqw;margin-top:1.4cqw;flex:1;align-items:stretch;min-height:0}
+.wedge{display:flex;flex-direction:column;justify-content:center}
+.wedge-hero b{font-family:var(--disp);font-size:6.6cqw;line-height:.9;color:var(--navy);font-variant-numeric:tabular-nums}
+.wedge-hero .wl{display:block;margin-top:.75cqw;font-family:var(--mono);font-size:.86cqw;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gray)}
+.wedge .wp{margin:1.1cqw 0 0;font-size:1.02cqw;line-height:1.5;color:var(--mut);font-weight:500;max-width:37cqw}
+.wedge .wp strong{color:var(--ink)}
+.funnel{margin-top:1.4cqw;display:flex;flex-direction:column;gap:0}
+.funnel-step{display:flex;align-items:center;gap:1cqw;padding:.7cqw 1cqw;position:relative}
+.funnel-step:before{content:"";position:absolute;left:0;top:0;bottom:0;width:.28cqw;background:var(--line2)}
+.funnel-step:first-child:before{background:var(--orange)}
+.funnel-step .fs-num{font-family:var(--disp);font-size:1.8cqw;line-height:1;color:var(--navy);min-width:6cqw}
+.funnel-step:first-child .fs-num{color:var(--orange)}
+.funnel-step .fs-lab{font-size:.92cqw;font-weight:600;color:var(--mut)}
+.funnel-step .fs-lab strong{color:var(--ink)}
+.comp-table{width:100%;border-collapse:collapse;align-self:center}
+.comp-table th{padding:.75cqw .75cqw;text-align:left;font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);border-bottom:2px solid var(--navy)}
+.comp-table td{padding:.85cqw .75cqw;font-size:.88cqw;font-weight:500;color:var(--mut);border-bottom:1px solid var(--line2);vertical-align:middle}
+.comp-table td:first-child{font-weight:700;color:var(--ink)}
+.comp-table tbody tr:last-child td{border-bottom:2px solid var(--navy)}
+.comp-table .yes{color:var(--orange-deep);font-weight:800}
+.comp-table .no{color:#b6bdc9}
+.comp-table .partial{color:var(--navy);font-weight:700}
+.comp-table tr.us td{background:var(--tint2)}
+.comp-table tr.us td:first-child{color:var(--orange-deep)}
+.moat-box{margin-top:.9cqw;padding:.9cqw 1.1cqw;background:var(--wash);border:1px solid var(--line);border-left:.3cqw solid var(--orange)}
+.moat-box .mh{font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-deep);margin-bottom:.5cqw}
+.moat-box ul{margin:0;padding:0;list-style:none}
+.moat-box li{position:relative;margin:.35cqw 0;padding-left:1cqw;font-size:.84cqw;line-height:1.38;color:var(--mut);font-weight:500}
+.moat-box li:before{content:"";position:absolute;left:0;top:.42em;width:.4cqw;height:.4cqw;background:var(--orange)}
+.moat-box li strong{color:var(--ink)}
+
+/* ================= TEAM ================= */
+.team-hero{display:grid;grid-template-columns:1.85fr 1fr;gap:2.2cqw;margin-top:1.8cqw;flex:1;align-items:stretch}
+.founder-panel{display:flex;flex-direction:column;padding:1.9cqw 1.8cqw 1.5cqw;background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.founder-panel:before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(circle at 90% 6%, #e8531522 0, transparent 36%),
+  radial-gradient(circle at 4% 98%, #111e4c 0, transparent 44%)}
+.founder-panel:after{content:"";position:absolute;left:0;top:0;bottom:0;width:.36cqw;background:var(--orange)}
+.founder-id{display:flex;gap:1.7cqw;align-items:flex-start;position:relative;z-index:1}
+.founder-id .ava{flex:none;width:14cqw;height:14cqw}
+.founder-id .ava img{display:block;width:100%;height:100%;object-fit:contain}
+.founder-id .role{font-family:var(--mono);font-size:.84cqw;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-hi)}
+.founder-id b{display:block;margin-top:.35cqw;font-family:var(--sans);font-weight:800;font-size:2.2cqw;line-height:1.08;color:#fff}
+.founder-id .creds{margin:.7cqw 0 0;font-family:var(--mono);font-size:.84cqw;line-height:1.55;letter-spacing:.04em;color:#a8b8d8}
+.founder-bio{position:relative;z-index:1;margin:1.2cqw 0 0;font-size:.98cqw;line-height:1.5;color:#d5ddec;font-weight:500}
+.founder-fit{position:relative;z-index:1;margin:.9cqw 0 0;padding:.8cqw 1cqw;background:#e8531514;border:1px solid #e8531533;font-size:.94cqw;line-height:1.48;color:#ffcdb5;font-weight:600;font-style:italic}
+.proof-list{position:relative;z-index:1;margin-top:1cqw;display:flex;flex-direction:column;gap:.5cqw}
+.proof{display:flex;align-items:baseline;gap:.55cqw;font-size:.88cqw;line-height:1.4;color:#c3cfe6;font-weight:500}
+.proof:before{content:"";flex:none;width:.42cqw;height:.42cqw;background:var(--orange);border-radius:50%;transform:translateY(-.06cqw)}
+.founder-panel .tags{position:relative;z-index:1;margin-top:auto;padding-top:1cqw;display:flex;flex-wrap:wrap;gap:.4cqw}
+.founder-panel .chip{padding:.22cqw .5cqw;font-size:.74cqw;background:#111e4c;color:#ffcdb5;border:1px solid #e8531533}
+.fund-col{display:flex;flex-direction:column;gap:0}
+.fund-card{display:flex;flex-direction:column;padding:1.05cqw 1.2cqw;background:var(--wash);border:1px solid var(--line);border-bottom:0;flex:1}
+.fund-card:last-child{border-bottom:1px solid var(--line)}
+.fund-card .fcard-icon{width:2.2cqw;height:2.2cqw;display:grid;place-items:center;background:var(--tint);border:1px solid #e8531533;color:var(--orange);font-size:1.2cqw;margin-bottom:.6cqw}
+.fund-card .role{font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+.fund-card b{display:block;margin-top:.3cqw;font-family:var(--sans);font-weight:800;font-size:1.16cqw;line-height:1.15;color:var(--ink)}
+.fund-card p{margin:.4cqw 0 0;font-size:.84cqw;line-height:1.4;color:var(--mut);font-weight:500}
+.fund-card .status{margin-top:auto;padding-top:.55cqw;font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.fund-card .tags{margin-top:auto;padding-top:.55cqw;display:flex;flex-wrap:wrap;gap:.35cqw}
+.fund-card .chip{padding:.2cqw .45cqw;font-size:.74cqw;background:#fff;color:var(--navy);border:1px solid var(--line2)}
+
+/* ================= RAISE ================= */
+.raise-head{display:flex;align-items:baseline;gap:1.8cqw;flex-wrap:wrap}
+.raise-head .big{font-family:var(--disp);font-size:5.2cqw;line-height:.9;color:var(--orange-hi)}
+.raise-head .to{font-family:var(--disp);font-size:2cqw;color:#3d549e}
+.raise-head .goal{font-family:var(--sans);font-weight:800;font-size:1.42cqw;text-transform:uppercase;letter-spacing:.03em;color:#fff;max-width:36cqw;line-height:1.25}
+.ms-rail{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1cqw;margin-top:1.7cqw}
+.ms-rail:before{content:"";position:absolute;left:1%;right:1%;top:.55cqw;height:2px;background:linear-gradient(90deg,var(--orange),#3d549e)}
+.ms{position:relative;padding-top:1.6cqw}
+.ms .dot{position:absolute;left:0;top:0;width:1.15cqw;height:1.15cqw;border-radius:50%;background:var(--deep2);border:.28cqw solid #3d549e}
+.ms:first-child .dot{border-color:var(--orange);background:var(--orange);box-shadow:0 0 0 .5cqw #e853152e}
+.ms .mic{display:grid;place-items:center;width:2.3cqw;height:2.3cqw;margin-bottom:.7cqw;background:#ffffff0c;border:1px solid #ffffff1e;color:#6b8fd4;font-size:1.2cqw}
+.ms:first-child .mic{color:var(--orange-hi);border-color:#e8531544;background:#e8531514}
+.ms small{font-family:var(--mono);font-size:.86cqw;font-weight:700;letter-spacing:.18em;color:var(--orange-hi);text-transform:uppercase}
+.ms b{display:block;margin-top:.45cqw;font-family:var(--sans);font-weight:800;font-size:1.26cqw;line-height:1.22;text-transform:uppercase;letter-spacing:.02em}
+.ms span{display:block;margin-top:.4cqw;color:#c3cde4;font-size:.94cqw;line-height:1.42;font-weight:500}
+.ms .kpi{display:block;margin-top:.55cqw;padding-top:.5cqw;border-top:1px dotted #ffffff2c;font-family:var(--mono);font-size:.82cqw;letter-spacing:.05em;color:var(--orange-hi)}
+.alloc{margin-top:1.5cqw}
+.alloc-bar{display:grid;grid-template-columns:55fr 25fr 20fr;height:2.3cqw;font-family:var(--mono);font-size:.82cqw;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.alloc-bar span{display:grid;place-items:center;white-space:nowrap;overflow:hidden}
+.alloc-bar span:nth-child(1){background:var(--orange);color:#fff}
+.alloc-bar span:nth-child(2){background:var(--navy);color:#fff}
+.alloc-bar span:nth-child(3){background:#2a3f7a;color:#c3cde4}
+.instrument{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:1cqw;margin-top:1.2cqw}
+.inst{padding:.75cqw 1cqw;background:#ffffff0a;border:1px solid #ffffff1c;border-left:.26cqw solid #3d549e}
+.inst small{font-family:var(--mono);font-size:.80cqw;font-weight:700;letter-spacing:.18em;color:#8d9ab8;text-transform:uppercase}
+.inst b{display:block;margin-top:.35cqw;font-family:var(--sans);font-weight:700;font-size:1.02cqw;line-height:1.3;color:#fff}
+.inst.key{background:#152a56;border:1px solid #3d549e;border-left:.3cqw solid var(--orange)}
+.inst.key small{color:var(--orange-hi)}
+.inst.key b{font-size:1.14cqw}
+
+/* ================= CLOSE ================= */
+.close-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.6cqw;flex:1;align-items:center;margin-top:1cqw}
+.close-title{font-size:3.7cqw!important;max-width:56cqw;line-height:1.18}
+.close-title .mark{padding:.01em .2em .05em}
+.echo{display:flex;gap:2.4cqw;margin-top:1.6cqw;padding-top:1.1cqw;border-top:1px solid #ffffff24}
+.echo div b{font-family:var(--disp);font-size:5.6cqw;line-height:1;color:#fff;white-space:nowrap}
+.echo div b i{font-style:normal;color:var(--orange-hi)}
+.echo div>span{display:block;margin-top:.45cqw;font-family:var(--mono);font-size:.88cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9aa8c4}
+.close-card{padding:1.6cqw 1.8cqw;background:#071029e0;border:1px solid #ffffff28;border-left:.36cqw solid var(--orange)}
+.close-card h3{margin:.75cqw 0 0;font-family:var(--disp);font-weight:400;font-size:2.1cqw;text-transform:uppercase;letter-spacing:.01em;color:#fff;line-height:1.1}
+.close-card .cta-sub{margin-top:.7cqw;font-size:1.14cqw;line-height:1.5;color:#c3cde4;font-weight:500}
+.contact{margin-top:1.2cqw;padding:.85cqw 1.1cqw;background:#ffffff08;border:1px solid #ffffff1a;display:flex;align-items:center;gap:.9cqw}
+.contact .cl{font-family:var(--mono);font-size:.78cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8d9ab8;flex:none}
+.contact p{margin:0;font-size:1.02cqw;line-height:1.45;color:#c3cde4;font-weight:500}
+.contact p b{color:#fff;font-weight:700}
+
+/* ================= NAV CHROME ================= */
+.hit{position:fixed;z-index:6;top:0;bottom:0;width:16vw;border:0;background:transparent;cursor:pointer}
+.hit.prev{left:0;cursor:w-resize}.hit.next{right:0;cursor:e-resize}
+.chrome{position:fixed;z-index:8;left:50%;bottom:18px;display:flex;align-items:center;gap:10px;padding:7px 9px;border:1px solid #ffffff24;border-radius:99px;background:#0c1a3dd8;backdrop-filter:blur(16px);transform:translateX(-50%);opacity:0;transition:opacity .3s var(--ease)}
+body.show .chrome,.chrome:hover,.chrome:focus-within{opacity:1}
+.chrome button{width:36px;height:36px;border:0;border-radius:50%;background:#ffffff14;color:#fff;font-size:17px;line-height:1;cursor:pointer;transition:background .25s,color .25s}
+.chrome button:hover{background:var(--orange);color:#fff}
+.ticks{display:flex;align-items:center;gap:5px;padding:0 4px}
+.tick{width:13px!important;height:3px!important;border-radius:2px!important;padding:0!important}
+.tick.on{width:22px!important;background:var(--orange)!important}
+.counter{min-width:66px;color:#ffffffa0;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-align:center;font-variant-numeric:tabular-nums}
+.progress{position:fixed;z-index:9;left:0;right:0;bottom:0;height:3px;background:#ffffff0d;opacity:0;transition:opacity .3s}
+body.show .progress{opacity:1}
+.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--orange-hi));transition:width .35s var(--ease)}
+
+.ic{display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+@media(max-width:720px){.chrome{bottom:9px}.hit{width:13vw}}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv,.pinw{opacity:1!important}
+  .type{max-width:100%!important;border-right-color:transparent}
+}
+@page{size:13.333333in 7.5in;margin:0}
+@media print{
+  html,body{display:block;width:auto;height:auto;overflow:visible;background:#fff}
+  .deck{width:13.333333in;max-width:none;height:auto;overflow:visible;box-shadow:none}
+  .slide{position:relative;display:block!important;width:13.333333in;height:7.5in;break-after:page;page-break-after:always;animation:none!important}
+  .slide:last-child{break-after:auto;page-break-after:auto}
+  /* Preserve the live deck's tonal depth when Chromium flattens translucent layers for PDF. */
+  .slide.dark:before{background:radial-gradient(circle at 86% 4%,#e8531520 0,transparent 30%),radial-gradient(circle at 4% 100%,#2a3f7a3d 0,transparent 32%),linear-gradient(150deg,#19336a 0,#0d2048 54%,#081431 100%)}
+  .slide.hero:before{background:radial-gradient(circle at 50% 50%,#e8531512 0,transparent 50%),linear-gradient(160deg,#122755 0,#081534 60%,#050f26 100%)}
+  .scrim.cover{background:linear-gradient(94deg,#071029e8 0,#0c1a3dc4 34%,#0c1a3d58 62%,#0c1a3d24 100%),linear-gradient(0deg,#071029d8 0,transparent 34%)}
+  .scrim.close{background:linear-gradient(96deg,#071029ec 0,#0c1a3dc8 40%,#0c1a3d72 70%,#0c1a3d34 100%),linear-gradient(0deg,#071029d0 0,transparent 32%)}
+  /* Chromium turns these subtle HTML shadows into large gray raster blocks in PDF output. */
+  .voice-card{box-shadow:none!important}
+  *{animation:none!important;transition:none!important}
+  .rv,.pinw{opacity:1!important}
+  .type{max-width:100%!important;border-right-color:transparent}
+  .chrome,.progress,.hit{display:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ ICON SPRITE ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8M8 17h8"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6 12h4m-2-2v4"/><circle cx="15" cy="11" r="1"/><circle cx="18" cy="13" r="1"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.6L2 14.5A2.5 2.5 0 0 0 4.5 17c.83 0 1.58-.4 2.06-1.07L8 14h8l1.44 1.93c.48.67 1.23 1.07 2.06 1.07a2.5 2.5 0 0 0 2.5-2.5L21.3 8.6A4 4 0 0 0 17.32 5Z"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.7L19.6 10l-5.7 1.9L12 17.6l-1.9-5.7L4.4 10l5.7-1.9Z"/><path d="M19 15l.9 2.6L22.5 18l-2.6.9L19 21.5l-.9-2.6L15.5 18l2.6-.9Z"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  </defs>
+</svg>
+
+<main class="deck" id="deck" aria-label="Veasyble Project Vendora First Touch Investor Deck v12">
+  <!-- 01 · COVER -->
+  <section class="slide dark cover active" data-title="Project Vendora" data-chrome="custom">
+    <img class="bgimg" src="v6_assets/cover.jpg" alt="Bui Vien nightlife street, Ho Chi Minh City, at night"/>
+    <i class="scrim cover"></i>
+    <div class="cover-net" aria-hidden="true">
+      <svg viewBox="0 0 520 560" preserveAspectRatio="xMidYMid slice">
+        <path class="ln" d="M60 90 180 40 320 80 450 150M180 40 260 200M60 90 120 230 260 200M230 340 370 420 400 280M80 380 160 480 320 510"/>
+        <circle class="nd pulse" cx="260" cy="200" r="4"/>
+        <circle class="nd pulse" cx="370" cy="420" r="4" style="animation-delay:1.1s"/>
+        <circle class="nd" cx="60" cy="90" r="3.4"/><circle class="nd" cx="320" cy="80" r="3.4"/>
+        <circle class="nd" cx="450" cy="150" r="3.4"/><circle class="nd" cx="230" cy="340" r="3.4"/>
+        <circle class="nd" cx="160" cy="480" r="3.4"/>
+        <circle class="nd2" cx="210" cy="120" r="2"/><circle class="nd2" cx="300" cy="400" r="2"/>
+      </svg>
+    </div>
+    <div class="content">
+      <div class="brandrow rv" style="--d:1"><span class="brandmark"><img src="v6_assets/veasyble_logo.jpg" alt="Veasyble — Making Retail Visibility Easy"/></span><span class="projtag">Project Vendora · First Touch · July 2026</span></div>
+      <h1 class="title rv" style="--d:2"><span class="mark">One brief.</span><br>One network.<br>Verified offline execution.</h1>
+      <p class="sub rv" style="--d:3">Veasyble is the booking infrastructure powering independent retail media in Vietnam — cafes, gaming venues and service retailers aggregated into one bookable network.</p>
+      <div class="cover-rail rv" style="--d:4">
+        <div><b><span data-count="150" data-suffix="">150</span><i>+</i></b><span>Target venues under agreement</span></div>
+        <div><b><span data-count="600" data-suffix="">600</span><i>+</i></b><span>Target listed media surfaces</span></div>
+        <div><b>HCMC</b><span>Launch market · 12-city expansion plan</span></div>
+      </div>
+    </div>
+    <div class="cover-credit">Cover photo: Bahnfrend · Wikimedia Commons · CC BY-SA 4.0</div>
+  </section>
+
+  <!-- 02 · PROBLEM + WHY NOW -->
+  <section class="slide light" data-title="The gap">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">The gap · Why now</p>
+      <h1 class="title rv" style="--d:1;font-size:2.9cqw">Independent retail media in Vietnam lacks a <span class="uline">standard booking layer.</span></h1>
+      <div class="prob-grid mt2">
+        <div class="prob-left">
+          <div class="pcard rv" style="--d:2">
+            <div class="h">Today — no booking layer</div>
+            <p>Brands source venue media through <strong>Zalo groups, spreadsheets and phone calls</strong> — one venue at a time, no standard pricing, no proof of delivery, no single invoice.</p>
+          </div>
+          <div class="pcard rv" style="--d:3">
+            <div class="h">The infrastructure void</div>
+            <p>GSO counts <strong>872k individual F&amp;B establishments</strong> — yet independent venues are still largely sourced and managed one-by-one. Chains have rate cards; independents need standardised access and proof.</p>
+          </div>
+          <div class="pcard rv" style="--d:4">
+            <div class="h">The window</div>
+            <p>Independent venues lack a standard booking layer. <strong>Veasyble is building the dedicated infrastructure</strong> to make supply discoverable, bookable and verifiable.</p>
+          </div>
+        </div>
+        <div class="prob-right rv" style="--d:5">
+          <div class="wn-call">
+            <div class="big">US$<span data-count="102">102</span><small>M/yr</small></div>
+            <div class="lab">Vietnam OOH ad spend · Statista 2026</div>
+          </div>
+          <div class="wn-facts">
+            <div><b>01</b><p><strong>Channel proven.</strong> Brands already buy Vietnam OOH at scale — and expect venues to become as buyable as digital.</p></div>
+            <div><b>02</b><p><strong>Venues digitally ready.</strong> Payments and connectivity are standard; nobody has packaged independent traffic as media inventory.</p></div>
+            <div><b>03</b><p><strong>Buyers asking for it.</strong> Every conversation starts from the same pain: fragmented supply, no verification, no single invoice.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="band push-bottom rv" style="--d:6"><b>The thesis</b><span>Veasyble builds the missing infrastructure —&nbsp;<span class="hl">one booking layer that makes independent retail media buyable.</span></span></div>
+    </div>
+  </section>
+
+  <!-- 03 · PRODUCT & WORKFLOW -->
+  <section class="slide light" data-title="Product & workflow">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">The solution · What is live</p>
+      <h1 class="title rv" style="--d:1;font-size:2.7cqw">From campaign brief to verified execution — <span class="uline">one live, managed network.</span></h1>
+      <p class="pos-line rv" style="--d:1">The booking infrastructure powering independent retail media.</p>
+      <div class="rail compact">
+        <div class="stop live rv" style="--d:2"><span class="num">01</span><i class="dot"></i><h3>Discover</h3><p>Search by city, retailer type, audience and format.</p><span class="st live"><i></i>Live</span></div>
+        <div class="stop build rv" style="--d:3"><span class="num">02</span><i class="dot"></i><h3>Book</h3><p>One brief; matched venue inventory in a single workflow.</p><span class="st build"><i></i>In build</span></div>
+        <div class="stop rv" style="--d:4"><span class="num">03</span><i class="dot"></i><h3>Activate</h3><p>Venue approval, materials and installation coordinated.</p><span class="st design"><i></i>Managed</span></div>
+        <div class="stop rv" style="--d:5"><span class="num">04</span><i class="dot"></i><h3>Measure</h3><p>Geo-tagged proof, delivery logs and campaign reporting.</p><span class="st live"><i></i>Tier 1 live</span></div>
+      </div>
+      <div class="app rv" style="--d:6">
+        <div class="app-top"><i></i><i></i><i></i><span class="url">veasyblemedia.com — <b>inventory explorer</b></span><span class="st build"><i></i>Product preview</span></div>
+        <div class="app-body">
+          <div class="app-side">
+            <span class="fh">Filters</span>
+            <div class="fitem"><svg class="ic"><use href="#i-map-pin"/></svg>Location</div>
+            <div class="fitem"><svg class="ic"><use href="#i-store"/></svg>Retailer type</div>
+            <div class="fitem"><svg class="ic"><use href="#i-users"/></svg>Audience</div>
+            <div class="fitem"><svg class="ic"><use href="#i-layout"/></svg>Media format</div>
+            <div class="app-stats">
+              <div><span>Target venues under agreement</span><b>150+</b></div>
+              <div><span>Target listed media surfaces</span><b>600+</b></div>
+              <div><span>Initial market</span><b>HCMC</b></div>
+            </div>
+          </div>
+          <div class="app-main">
+            <div class="searchbar"><svg class="glass" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="typebox"><span class="type">Search listed retail inventory across Ho Chi Minh City</span></span></div>
+            <div class="mapmock">
+              <div class="streets"></div>
+              <div class="artery" style="left:0;right:0;top:38%;height:.28cqw;transform:rotate(-4deg)"></div>
+              <div class="artery" style="top:0;bottom:0;left:56%;width:.28cqw;transform:rotate(7deg)"></div>
+              <div class="pinw" style="--d:0;left:22%;top:30%"><i class="pin"></i></div>
+              <div class="pinw" style="--d:1;left:46%;top:54%"><i class="pin"></i></div>
+              <div class="pinw" style="--d:2;left:68%;top:26%"><i class="pin"></i></div>
+              <div class="pinw" style="--d:3;left:81%;top:62%"><i class="pin"></i></div>
+              <span class="pin-label" style="left:23.5%;top:25.5%">District 1</span>
+              <span class="pin-label" style="left:47.5%;top:49.5%">Thu Duc</span>
+              <span class="pin-label" style="left:69.5%;top:21.5%">District 7</span>
+              <span class="pin-label" style="left:82.5%;top:57.5%">Binh Thanh</span>
+            </div>
+            <div class="vtable">
+              <div class="vtrow"><span>Venue</span><span>Type</span><span>District</span><span>Surfaces</span><span>Price/mo</span><span>Status</span></div>
+              <div class="vtrow"><b>Sai Gon Roastery Cafe</b><span>Cafe</span><span>District 1</span><span>14</span><span class="pr">VND 1.5M</span><span class="st live"><i></i>Listed</span></div>
+              <div class="vtrow"><b>Nexus Gaming Hub</b><span>Gaming</span><span>Thu Duc</span><span>22</span><span class="pr">VND 1.2M</span><span class="st live"><i></i>Listed</span></div>
+              <div class="vtrow"><b>Phuc Long Specialty</b><span>Coffee</span><span>District 3</span><span>9</span><span class="pr">VND 1.8M</span><span class="st live"><i></i>Listed</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mocklabel rv" style="--d:7"><span class="st build"><i></i>Illustrative</span><span class="txt">UI recreated for this brief — a live walkthrough of the production platform is offered in the meeting.</span></div>
+    </div>
+  </section>
+
+  <!-- 04 · SUPPLY — HERO DENSITY SLIDE -->
+  <section class="slide dark hero" data-title="Supply density">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Network plan · Density and coverage</p>
+      <h1 class="title rv" style="--d:1;font-size:3.15cqw">Density builds the moat. <span class="mark">Coverage wins markets.</span></h1>
+      <div class="network-legend rv" style="--d:2"><strong>Current network:</strong> 35 live venues / ~140 media surfaces &nbsp;·&nbsp; <strong>Network plan:</strong> 150+ venues / 600+ listed media surfaces</div>
+      <div class="hero-metrics">
+        <div class="hm rv" style="--d:3"><b>2.0<i>M</i></b><span>Target monthly venue visits</span></div>
+        <div class="hm rv" style="--d:4"><b>50<i>%</i></b><span>Target gaming-café coverage</span></div>
+        <div class="hm rv" style="--d:5"><b>25<i>%</i></b><span>Target specialty-coffee coverage</span></div>
+        <div class="hm rv" style="--d:6"><b>25<i>%</i></b><span>Target gym &amp; fitness coverage</span></div>
+      </div>
+      <div class="density-grid">
+        <div class="dg-cell hot rv" style="--d:6;--fill:0.8"><span class="dg-name">Live network</span><span class="dg-val">35</span><span class="dg-sub">venues across HCMC</span></div>
+        <div class="dg-cell hot rv" style="--d:8;--fill:0.65"><span class="dg-name">Gaming cafés</span><span class="dg-val">100%</span><span class="dg-sub">identified premium-café list</span></div>
+        <div class="dg-cell rv" style="--d:9;--fill:0.35"><span class="dg-name">Specialty coffee</span><span class="dg-val">25%</span><span class="dg-sub">target HCMC coverage</span></div>
+        <div class="dg-cell rv" style="--d:10;--fill:0.35"><span class="dg-name">Premium gyms</span><span class="dg-val">25%</span><span class="dg-sub">target HCMC coverage</span></div>
+        <div class="dg-cell rv" style="--d:11;--fill:0.55"><span class="dg-name">Network plan</span><span class="dg-val">150+</span><span class="dg-sub">venues under agreement</span></div>
+        <div class="dg-cell rv" style="--d:12;--fill:0.45"><span class="dg-name">Surface density</span><span class="dg-val">4–5</span><span class="dg-sub">surfaces per venue</span></div>
+      </div>
+      <div class="hero-sub">
+        <div class="hs rv" style="--d:13"><b><span data-count="600">600</span><i>+</i></b><span>Target listed media surfaces</span></div>
+        <div class="hs rv" style="--d:14"><b><span data-count="150">150</span><i>+</i></b><span>Target venues under agreement</span></div>
+        <div class="hs rv" style="--d:14"><b><span data-count="70">70</span><i>+</i></b><span>Signed in first operating month</span></div>
+        <div class="hs rv" style="--d:15"><b>~185/mo</b><span>Onboarding capacity</span></div>
+        <div class="hs rv" style="--d:17"><b>~2,000</b><span>Target stores end Y1</span></div>
+      </div>
+      <p class="source-note push-bottom rv" style="--d:18">CURRENT NETWORK COMPANY-REPORTED. NETWORK-PLAN METRICS ARE OPERATING TARGETS. SUPPLY CAC US$10.70/STORE · RAW PROOF FILES IN DATA ROOM · MODEL V5.</p>
+    </div>
+  </section>
+
+  <!-- 05 · ADVERTISER PIPELINE — CARDS -->
+  <section class="slide dark" data-title="Demand pipeline">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Advertiser pipeline · June 2026</p>
+      <h1 class="title rv" style="--d:1">Five qualified buyer conversations — <span class="uline">one proposal submitted.</span></h1>
+      <div class="cards">
+        <div class="card hot rv" style="--d:2">
+          <span class="card-icon"><svg class="ic"><use href="#i-gamepad"/></svg></span>
+          <span class="card-name">Gaming brand A</span>
+          <span class="card-sector">Gaming hardware</span>
+          <span class="card-loc">20 locations</span>
+          <span class="card-gmv">VND 60–80M</span>
+          <span class="stage s1">Proposal submitted</span>
+        </div>
+        <div class="card rv" style="--d:3">
+          <span class="card-icon"><svg class="ic"><use href="#i-droplet"/></svg></span>
+          <span class="card-name">Beverage brand B</span>
+          <span class="card-sector">FMCG beverage</span>
+          <span class="card-loc">50 locations</span>
+          <span class="card-gmv">VND 120M</span>
+          <span class="stage s2">Venue matching</span>
+        </div>
+        <div class="card rv" style="--d:4">
+          <span class="card-icon"><svg class="ic"><use href="#i-users"/></svg></span>
+          <span class="card-name">Agency C</span>
+          <span class="card-sector">Media agency</span>
+          <span class="card-loc">30–100 locations</span>
+          <span class="card-gmv">TBD</span>
+          <span class="stage s3">Product demo</span>
+        </div>
+        <div class="card rv" style="--d:5">
+          <span class="card-icon"><svg class="ic"><use href="#i-coffee"/></svg></span>
+          <span class="card-name">F&amp;B chain D</span>
+          <span class="card-sector">Food &amp; beverage</span>
+          <span class="card-loc">15 locations</span>
+          <span class="card-gmv">VND 45M</span>
+          <span class="stage s3">Discovery</span>
+        </div>
+        <div class="card rv" style="--d:6">
+          <span class="card-icon"><svg class="ic"><use href="#i-gamepad"/></svg></span>
+          <span class="card-name">Gaming apps E</span>
+          <span class="card-sector">Mobile gaming apps</span>
+          <span class="card-loc">10 apps</span>
+          <span class="card-gmv">VND 30M</span>
+          <span class="stage s3">Discovery</span>
+        </div>
+      </div>
+      <div class="pipe-source rv" style="--d:7">
+        <span class="sh">Pipeline source and cadence</span>
+        <p><strong>Founder network, platform inbound, and agency referrals</strong> — generating 3.5 qualified opportunities/month (model). Independent advertiser and agency leaders validate the need for structured, measurable offline activation.</p>
+      </div>
+      <p class="source-note push-bottom rv" style="--d:8">ANONYMISED, FOUNDER-REPORTED PIPELINE AS OF JUNE 2026 · VALUES ARE INDICATIVE CAMPAIGN VALUES · ONE PROPOSAL SUBMITTED · CONVERSION IS A MODEL ASSUMPTION, NOT HISTORICAL PERFORMANCE · MODEL V5.</p>
+    </div>
+  </section>
+
+  <!-- 06 · MARKET VOICES -->
+  <section class="slide light" data-title="Market voices">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Independent validation · Market voices</p>
+      <h1 class="title rv" style="--d:1">Advertisers and agency leaders see the same gap: <span class="uline">offline activation needs infrastructure.</span></h1>
+      <div class="voice-grid">
+        <article class="voice-card rv" style="--d:2">
+          <blockquote>“Independent retail represents a massive opportunity but has historically been difficult to access, manage and measure at scale. Veasyble creates a structured retail media network with better visibility, accountability and measurement.”</blockquote>
+          <div class="voice-by"><img src="v12_assets/satyajit-ghosh.jpg" alt="Satyajit Ghosh"/><div><b>Satyajit Ghosh</b><span>Founder &amp; CEO, Daybreak Media · Former Head of Media, Unilever Vietnam</span><span>20+ years across brand strategy, media and ROI optimisation in Asia</span></div></div>
+        </article>
+        <article class="voice-card rv" style="--d:3">
+          <blockquote>“Veasyble creates a much-needed infrastructure layer by connecting fragmented retail spaces into a single, scalable and measurable media network.”</blockquote>
+          <div class="voice-by"><img src="v12_assets/sudarshan-saha.jpg" alt="Sudarshan Saha"/><div><b>Sudarshan Saha</b><span>Former marketing &amp; media leader across Nestlé, Unilever, P&amp;G, Coca-Cola, GSK and Reliance Group</span><span>Board Member, MMA Asia Pacific Vietnam Chapter (2022–2024)</span></div></div>
+        </article>
+        <article class="voice-card rv" style="--d:4">
+          <blockquote>“Veasyble is creating a unique opportunity by transforming fragmented retail environments into a structured media platform that agencies can integrate into campaign planning and brand strategies.”</blockquote>
+          <div class="voice-by"><img src="v12_assets/amit-thakur.jpg" alt="Amit Thakur"/><div><b>Amit Thakur</b><span>CEO, Dentsu Media Vietnam · Former Managing Partner, Mindshare Vietnam</span><span>20+ years in media strategy, AdTech and digital innovation across APAC and the Middle East</span></div></div>
+        </article>
+      </div>
+      <p class="source-note push-bottom rv" style="--d:5">ENDORSEMENTS PROVIDED FOR THIS DECK · ATTRIBUTIONS AS SUPPLIED · FULL TEXT AND SUPPORTING CONTEXT AVAILABLE ON REQUEST.</p>
+    </div>
+  </section>
+
+  <!-- 07 · BUSINESS MODEL -->
+  <section class="slide dark" data-title="Business model">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Business model · Infrastructure economics</p>
+      <h1 class="title rv" style="--d:1">A take rate on every campaign — <span class="mark">infrastructure economics, not agency economics.</span></h1>
+      <div class="flow3 rv" style="--d:2">
+        <div class="fnode">
+          <span class="fic"><svg class="ic"><use href="#i-megaphone"/></svg></span>
+          <span class="fl">Brand pays · campaign GMV</span><b>VND 39M</b><span>~US$1,500 min. campaign</span>
+        </div>
+        <div class="farr"><svg class="ic"><use href="#i-arrow"/></svg><span>GMV in</span></div>
+        <div class="fnode win">
+          <span class="fic"><svg class="ic"><use href="#i-shield"/></svg></span>
+          <span class="fl">Veasyble nets · 40% take</span><b>VND 16M</b><span>~US$600 per campaign</span>
+        </div>
+        <div class="farr"><svg class="ic"><use href="#i-arrow"/></svg><span>60% out</span></div>
+        <div class="fnode">
+          <span class="fic"><svg class="ic"><use href="#i-store"/></svg></span>
+          <span class="fl">Venue earns · 60% payout</span><b>VND 23M</b><span>~US$900 venue payout per campaign</span>
+        </div>
+      </div>
+      <div class="flywheel rv" style="--d:3">
+        <span class="fw-title">Network effects flywheel</span>
+        <div class="fw-loop">
+          <span class="fw-node">More venues</span><span class="fw-arr">&#8594;</span>
+          <span class="fw-node">Better targeting</span><span class="fw-arr">&#8594;</span>
+          <span class="fw-node key">More advertisers</span><span class="fw-arr">&#8594;</span>
+          <span class="fw-node">More revenue</span><span class="fw-arr">&#8594;</span>
+          <span class="fw-node">More venue income</span><span class="fw-arr">&#8594;</span>
+          <span class="fw-node key">More venues join</span><span class="fw-arr">&#8594;</span>
+          <span class="fw-node">Compounding network advantage</span>
+        </div>
+        <div class="fw-metrics">
+          <div class="fwm"><b>9.3<i>x</i></b><span>Modelled LTV / CAC</span></div>
+          <div class="fwm"><b>US$770</b><span>Modelled ARPU / brand / month</span></div>
+          <div class="fwm"><b>&lt;2<i>mo</i></b><span>Modelled CAC payback</span></div>
+        </div>
+      </div>
+      <div class="ev-grid">
+        <div class="ev-col observed rv" style="--d:4">
+          <span class="eh">Observed</span>
+          <ul>
+            <li><strong>US$10.70 supply CAC</strong> — team-led onboarding, actual spend</li>
+            <li><strong>70+ venue agreements in month one</strong> — company-reported</li>
+            <li><strong>~185 retailers/month</strong> current onboarding capacity with team of three</li>
+          </ul>
+        </div>
+        <div class="ev-col validate rv" style="--d:5">
+          <span class="eh">Hypothesis → Experiment → Metric</span>
+          <ul>
+            <li><strong>Brands will pay US$1,500+</strong> → First 3 campaigns → Invoiced GMV</li>
+            <li><strong>40% take rate holds</strong> → Paid invoices → Gross margin confirmed</li>
+            <li><strong>87% repeat share by M12</strong> → Repeat bookings → Retention curve</li>
+          </ul>
+        </div>
+      </div>
+      <p class="source-note push-bottom rv" style="--d:6">VEASYBLE x WISDOMISE FINANCIAL MODEL V5 (JUL 2026) · FX 26,000 VND/USD · Y1 REVENUE US$69K · EBITDA BREAKEVEN MONTH 9.</p>
+    </div>
+  </section>
+
+  <!-- 07 · MARKET WEDGE + COMPETITIVE FRAME -->
+  <section class="slide light" data-title="Market wedge">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Market wedge · Competitive frame</p>
+      <h1 class="title rv" style="--d:1">A meaningful wedge — <span class="uline">sized from the ground up.</span></h1>
+      <div class="mkt-grid">
+        <div class="wedge">
+          <div class="wedge-hero rv" style="--d:2">
+            <b>~900k</b>
+            <span class="wl">Serviceable independent venues · initial target categories</span>
+          </div>
+          <div class="funnel rv" style="--d:3">
+            <div class="funnel-step"><span class="fs-num">900k</span><span class="fs-lab"><strong>Serviceable venue universe</strong> — initial target categories; census reconciliation in data room</span></div>
+            <div class="funnel-step"><span class="fs-num">2,000</span><span class="fs-lab"><strong>Y1 target</strong> — HCMC network at model capacity</span></div>
+            <div class="funnel-step"><span class="fs-num">12</span><span class="fs-lab"><strong>City expansion</strong> — replication playbook post-HCMC</span></div>
+            <div class="funnel-step"><span class="fs-num">US$1M</span><span class="fs-lab"><strong>5-year revenue</strong> — Series A story at US$31K/mo run-rate</span></div>
+          </div>
+          <p class="wp rv" style="--d:4">GSO Census counts <strong>872k individual F&amp;B venues plus 314k recreation establishments</strong>. iPOS tracks just 323k formal — the rest are offline and unaggregated.</p>
+        </div>
+        <div class="rv" style="--d:5">
+          <table class="comp-table">
+            <thead><tr><th>Alternative</th><th>Indep. supply</th><th>Booking</th><th>Verification</th><th>Why they can't copy</th></tr></thead>
+            <tbody>
+              <tr><td>Grab / super-apps</td><td class="no">No</td><td class="no">No</td><td class="no">No</td><td class="no">No venue relationships, no offline media DNA</td></tr>
+              <tr><td>JCDecaux / Goldsun</td><td class="no">Chain-only</td><td class="partial">Manual</td><td class="partial">Variable</td><td class="no">No independent supply infrastructure</td></tr>
+              <tr><td>TikTok / Google</td><td class="no">Digital-only</td><td class="yes">Yes</td><td class="no">No physical</td><td class="no">No physical verification capability</td></tr>
+              <tr><td>Shopee / e-commerce</td><td class="no">No</td><td class="yes">Yes</td><td class="yes">Digital</td><td class="no">E-commerce, not offline media</td></tr>
+              <tr class="us"><td>Veasyble</td><td class="yes">Aggregated</td><td class="partial">In build</td><td class="yes">Live (Tier 1)</td><td class="yes">Data density + relationships + switching costs</td></tr>
+            </tbody>
+          </table>
+          <div class="moat-box">
+            <span class="mh">Why Veasyble can win</span>
+            <ul>
+              <li><strong>Focused wedge:</strong> high-dwell, independent service venues where brands need curated access</li>
+              <li><strong>Field relationships:</strong> founder-led sourcing and onboarding across priority categories</li>
+              <li><strong>Verification workflow:</strong> geo-tagged proof system built into the operating process</li>
+              <li><strong>Venue value:</strong> recurring media income aligns venue participation with campaign delivery</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="source-note push-bottom rv" style="--d:6">VENUES: GSO ECONOMIC CENSUS 2021 · FORMAL COUNT: IPOS.VN x NESTLE PROFESSIONAL 2025 · REVENUE: MODEL V5.</p>
+    </div>
+  </section>
+
+  <!-- 08 · TEAM -->
+  <section class="slide light" data-title="Team">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Team</p>
+      <h1 class="title rv" style="--d:1">Founder-led commercial validation — <span class="uline">capital adds senior sales capacity.</span></h1>
+      <div class="team-hero">
+        <div class="founder-panel rv" style="--d:2">
+          <div class="founder-id">
+            <span class="ava"><img src="Veasyble_Investor_Teaser_20260714_assets/amit-sharma.png" alt="Amit Sharma, Founder &amp; CEO"/></span>
+            <div>
+              <span class="role">Founder &amp; CEO</span>
+              <b>Amit Sharma</b>
+              <p class="creds">Pharmacity · Ergo Global · GreenKPO<br>India · Singapore · Vietnam</p>
+            </div>
+          </div>
+          <p class="founder-fit">"Spent 15 years selling offline consumer products into fragmented Vietnamese retail — first at Pharmacity, then across three markets."</p>
+          <p class="founder-bio">Built Veasyble by personally validating retailer acquisition across HCMC before raising institutional capital. Software that humans temporarily assist — not an agency with software.</p>
+          <div class="proof-list">
+            <div class="proof">Led marketing for one of Vietnam's largest retail pharmacy chains (Pharmacity)</div>
+            <div class="proof">15+ years across agency, retail, fintech and technology — India, Singapore, Vietnam</div>
+            <div class="proof">Built the initial venue network personally before hiring a commercial team</div>
+            <div class="proof">Founder still owns enterprise sales and strategic partnerships</div>
+          </div>
+          <div class="tags"><span class="chip">Commercial</span><span class="chip">Multi-market</span><span class="chip">HCMC-based</span></div>
+        </div>
+        <div class="fund-col">
+          <div class="fund-card rv" style="--d:3">
+            <span class="fcard-icon"><svg class="ic"><use href="#i-trend"/></svg></span>
+            <span class="role">Scaling move · Funded by this round</span>
+            <b>Commercial leadership expansion</b>
+            <p>Senior Enterprise Sales · Product Manager · First in-house Engineering Lead — converting a founder project into a company.</p>
+            <span class="status">Search open · shortlist this quarter</span>
+          </div>
+          <div class="fund-card rv" style="--d:4">
+            <span class="fcard-icon"><svg class="ic"><use href="#i-store"/></svg></span>
+            <span class="role">In place</span>
+            <b>Operations · team of three</b>
+            <p>Marketing and field ops: retailer sourcing, onboarding and listing — current capacity for ~185 retailers/month.</p>
+            <div class="tags"><span class="chip">Marketing</span><span class="chip">Field ops</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="band push-bottom rv" style="--d:6"><b>Tech strategy</b><span>Phase 1: outsourced development to reach commercial validation at minimal burn.&nbsp;<span class="hl">Phase 2 (this round): begin building internal product &amp; engineering</span>&nbsp;once customer demand is proven.</span></div>
+    </div>
+  </section>
+
+  <!-- 09 · THE RAISE -->
+  <section class="slide dark" data-title="The raise">
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">Pre-seed raise</p>
+      <div class="raise-head rv" style="--d:1">
+        <span class="big">US$<span data-count="200">200</span>K</span>
+        <span class="to">&#8594;</span>
+        <span class="goal">12 months to four inflection points — from first invoice to seed-ready</span>
+      </div>
+      <div class="ms-rail">
+        <div class="ms rv" style="--d:2"><i class="dot"></i><span class="mic"><svg class="ic"><use href="#i-doc"/></svg></span><small>First milestone</small><b>Demand signal confirmed</b><span>First paid pilot signed — proves brands will pay for independent venue media.</span><span class="kpi">Inflection · First paid pilot → demand validated</span></div>
+        <div class="ms rv" style="--d:3"><i class="dot"></i><span class="mic"><svg class="ic"><use href="#i-coins"/></svg></span><small>3–6 months</small><b>Unit economics proven</b><span>3–5 campaigns executed at 40% take rate — invoiced, not modelled.</span><span class="kpi">Inflection · 40% take rate invoiced → margins real</span></div>
+        <div class="ms rv" style="--d:4"><i class="dot"></i><span class="mic"><svg class="ic"><use href="#i-repeat"/></svg></span><small>6–9 months</small><b>Sales playbook repeatable</b><span>Repeat booking confirmed — CAC validated, retention curve established.</span><span class="kpi">Inflection · Repeat booking → CAC validated</span></div>
+        <div class="ms rv" style="--d:5"><i class="dot"></i><span class="mic"><svg class="ic"><use href="#i-trend"/></svg></span><small>9–12 months</small><b>Seed-ready</b><span>US$31K/mo GMV run-rate, 16 brands, 87% repeat share — the Series A story.</span><span class="kpi">Inflection · US$31K/mo GMV → Series A narrative</span></div>
+      </div>
+      <div class="alloc rv" style="--d:6">
+        <div class="alloc-bar"><span>Talent &amp; BD · 55%</span><span>Product &amp; Eng · 25%</span><span>Field ops · 20%</span></div>
+      </div>
+      <div class="instrument">
+        <div class="inst rv" style="--d:7"><small>Instrument</small><b>SAFE / convertible — valuation cap and discount to be set with lead investor</b></div>
+        <div class="inst rv" style="--d:8"><small>Structure</small><b>Singapore HoldCo over Vietnam operating company</b></div>
+        <div class="inst key rv" style="--d:9"><small>Runway</small><b>12 months · ~US$8.8K/mo burn · EBITDA breakeven month 9 (model)</b></div>
+      </div>
+      <p class="source-note push-bottom rv" style="--d:10">PRE-SEED: RAISING US$200K VIA SAFE / CONVERTIBLE · VALUATION CAP AND DISCOUNT TBD · PIPELINE INPUT JUN 2026 · FULL CAP TABLE AND STRUCTURE IN DATA ROOM · MODEL V5.</p>
+    </div>
+  </section>
+
+  <!-- 10 · CLOSE -->
+  <section class="slide dark" data-title="The invitation" data-chrome="custom">
+    <img class="bgimg" src="v6_assets/network-wall.jpg" alt="Venue wall running a grid of advertising screens"/>
+    <i class="scrim close"></i>
+    <div class="content">
+      <p class="eyebrow rv" style="--d:0">The invitation</p>
+      <div class="close-grid">
+        <div>
+          <h1 class="title close-title rv" style="--d:1">The supply exists. <span class="mark">The next 12 months prove the demand.</span></h1>
+          <div class="echo rv" style="--d:2">
+            <div><b>US$<span data-count="200">200</span>K</b><span>This round</span></div>
+            <div><b><span data-count="5">5</span></b><span>Active buyer discussions</span></div>
+            <div><b><span data-count="12">12</span></b><span>Months to seed-ready</span></div>
+          </div>
+        </div>
+        <div class="rv" style="--d:3">
+          <div class="close-card">
+            <span class="st live"><i></i>Next step</span>
+            <h3>30-minute live walkthrough</h3>
+            <p class="cta-sub">See the production platform, retailer agreements, and pipeline in a single working session. Platform, proof files, and financial model — all in one call.</p>
+          </div>
+          <div class="contact">
+            <span class="cl">Exclusive advisor</span>
+            <p><b>Wisdomise JSC</b> · 15B/8 Le Thanh Ton, District 1, HCMC · info@veasyblemedia.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<button aria-label="Previous slide" class="hit prev" id="prevHit"></button>
+<button aria-label="Next slide" class="hit next" id="nextHit"></button>
+<div aria-label="Presentation controls" class="chrome">
+  <button aria-label="Previous slide" id="prev">&#8249;</button>
+  <span class="ticks" id="ticks"></span>
+  <span class="counter" id="counter">01 / 10</span>
+  <button aria-label="Next slide" id="next">&#8250;</button>
+  <button aria-label="Toggle fullscreen" id="full">&#x26F6;</button>
+</div>
+<div class="progress"><span id="bar"></span></div>
+
+<script>
+(function(){
+  document.body.classList.add('js');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isPrint = window.matchMedia && matchMedia('print').matches;
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var counter = document.getElementById('counter'), bar = document.getElementById('bar'), ticksBox = document.getElementById('ticks');
+  var index = 0, timer;
+
+  /* build folios, footers, tick nav */
+  slides.forEach(function(slide, i){
+    var f = document.createElement('div');
+    f.className = 'folio';
+    f.innerHTML = String(i+1).padStart(2,'0') + ' / ' + String(slides.length).padStart(2,'0') + '<span class="conf">Private &amp; confidential</span>';
+    slide.appendChild(f);
+    var t = document.createElement('button');
+    t.className = 'tick'; t.setAttribute('aria-label','Go to slide ' + (i+1));
+    t.addEventListener('click', function(){ show(i); chromeShow(); });
+    ticksBox.appendChild(t);
+  });
+  var ticks = Array.prototype.slice.call(ticksBox.children);
+
+  /* animated counters */
+  function fmt(v){ return Math.round(v).toLocaleString('en-US'); }
+  function setFinal(el){
+    el.textContent = (el.dataset.prefix || '') + fmt(parseFloat(el.dataset.count) || 0) + (el.dataset.suffix || '');
+  }
+  function runCounters(slide){
+    var els = slide.querySelectorAll('[data-count]');
+    Array.prototype.forEach.call(els, function(el){
+      var target = parseFloat(el.dataset.count) || 0;
+      var pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+      if (reduce || isPrint){ setFinal(el); return; }
+      var t0 = null, dur = 1250;
+      function step(t){
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / dur);
+        var e = 1 - Math.pow(1 - p, 3);
+        el.textContent = pre + fmt(target * e) + suf;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  window.addEventListener('beforeprint', function(){
+    Array.prototype.forEach.call(document.querySelectorAll('[data-count]'), setFinal);
+  });
+
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function show(n){
+    index = (n + slides.length) % slides.length;
+    slides.forEach(function(s,i){ s.classList.toggle('active', i === index); });
+    ticks.forEach(function(t,i){ t.classList.toggle('on', i === index); });
+    counter.textContent = pad(index+1) + ' / ' + pad(slides.length);
+    bar.style.width = ((index+1) / slides.length * 100) + '%';
+    document.title = 'Veasyble | Project Vendora — ' + (slides[index].dataset.title || '');
+    history.replaceState(null, '', '#slide-' + (index+1));
+    runCounters(slides[index]);
+  }
+  function chromeShow(){
+    document.body.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ document.body.classList.remove('show'); }, 1700);
+  }
+
+  document.getElementById('prev').addEventListener('click', function(){ show(index-1); chromeShow(); });
+  document.getElementById('next').addEventListener('click', function(){ show(index+1); chromeShow(); });
+  document.getElementById('prevHit').addEventListener('click', function(){ show(index-1); });
+  document.getElementById('nextHit').addEventListener('click', function(){ show(index+1); });
+  document.getElementById('full').addEventListener('click', function(){
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (['ArrowRight','PageDown',' ','Enter'].indexOf(e.key) > -1){ e.preventDefault(); show(index+1); }
+    else if (['ArrowLeft','PageUp','Backspace'].indexOf(e.key) > -1){ e.preventDefault(); show(index-1); }
+    else if (e.key === 'Home'){ e.preventDefault(); show(0); }
+    else if (e.key === 'End'){ e.preventDefault(); show(slides.length-1); }
+    else if (e.key.toLowerCase() === 'f'){ document.getElementById('full').click(); }
+    else if (e.key.toLowerCase() === 'p'){ window.print(); }
+    chromeShow();
+  });
+
+  /* touch swipe */
+  var tx = null;
+  document.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; chromeShow(); }, {passive:true});
+  document.addEventListener('touchend', function(e){
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx;
+    if (Math.abs(dx) > 42) show(index + (dx < 0 ? 1 : -1));
+    tx = null;
+  }, {passive:true});
+
+  document.addEventListener('mousemove', chromeShow, {passive:true});
+
+  var hash = parseInt(location.hash.replace(/^#(?:slide-)?/, ''), 10);
+  show(Number.isFinite(hash) ? hash - 1 : 0);
+}());
+</script>
+</body>
+</html>
